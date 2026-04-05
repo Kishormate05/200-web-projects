@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strong Password Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>🔐 Strong Password Generator</h1>
+
+    <div class="output-box">
+        <input type="text" id="password" readonly>
+        <button onclick="copyPassword()">📋 Copy</button>
+    </div>
+
+    <div class="settings">
+        <label>Password Length:
+            <span id="lengthValue">12</span>
+        </label>
+        <input type="range" id="length" min="6" max="30" value="12">
+
+        <label><input type="checkbox" id="uppercase" checked> Uppercase (A-Z)</label>
+        <label><input type="checkbox" id="lowercase" checked> Lowercase (a-z)</label>
+        <label><input type="checkbox" id="numbers" checked> Numbers (0-9)</label>
+        <label><input type="checkbox" id="symbols" checked> Symbols (!@#$)</label>
+    </div>
+
+    <button class="generate" onclick="generatePassword()">⚡ Generate Password</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

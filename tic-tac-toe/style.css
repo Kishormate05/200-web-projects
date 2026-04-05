@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#141E30,#243B55);
+    color:white;
+}
+
+.game{
+    text-align:center;
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    grid-template-rows:repeat(3,100px);
+    gap:5px;
+    margin-bottom:15px;
+}
+
+.cell{
+    background:rgba(255,255,255,0.15);
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.cell:hover{
+    background:rgba(255,255,255,0.25);
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    background:#00c9ff;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Mobile */
+@media(max-width:500px){
+    .board{
+        grid-template-columns:repeat(3,80px);
+        grid-template-rows:repeat(3,80px);
+    }
+}

@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    width:100vw;
+    height:100vh;
+    background:#1e2a38;
+    color:white;
+}
+
+.container{
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/* BOARD */
+.board-area{
+    position:relative;
+    width:90vmin;
+    height:90vmin;
+    max-width:600px;
+    max-height:600px;
+}
+
+#board{
+    width:100%;
+    height:100%;
+    display:grid;
+    grid-template-columns:repeat(10,1fr);
+    border:3px solid white;
+    position:absolute;
+    top:0;
+    left:0;
+    z-index:1;
+}
+
+.cell{
+    border:1px solid rgba(255,255,255,0.3);
+    font-size:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* Snake & ladder cells */
+.snake-cell{ background:rgba(255,0,0,0.25); }
+.ladder-cell{ background:rgba(0,255,100,0.25); }
+
+#canvas{
+    position:absolute;
+    inset:0;
+    z-index:2;
+    pointer-events:none;
+}
+
+/* Tokens */
+.player1,.player2{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    position:absolute;
+    bottom:2px;
+}
+.player1{ background:red; left:2px; }
+.player2{ background:cyan; right:2px; }
+
+/* PANEL */
+.panel{
+    background:rgba(255,255,255,0.1);
+    padding:15px;
+    border-radius:10px;
+    width:220px;
+    text-align:center;
+}
+
+button{
+    margin-top:10px;
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    background:#00c9ff;
+    font-weight:bold;
+}
+
+.dice{
+    font-size:40px;
+    margin:10px;
+}
+
+.roll{
+    animation:spin .5s linear infinite;
+}
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.message{
+    margin:10px 0;
+    padding:8px;
+    background:rgba(0,0,0,0.3);
+    border-radius:8px;
+    min-height:40px;
+}

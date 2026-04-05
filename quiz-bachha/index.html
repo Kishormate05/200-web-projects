@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Math Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🧮 Kids Math Quiz</h1>
+
+  <!-- START SCREEN -->
+  <div id="startScreen">
+    <input type="text" id="name" placeholder="Enter your name">
+    
+    <select id="level">
+      <option value="simple">Simple</option>
+      <option value="intermediate">Intermediate</option>
+      <option value="moderate">Moderate</option>
+    </select>
+
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quizScreen" class="hidden">
+    <h2 id="playerName"></h2>
+    <p>Question <span id="qNo">1</span> / 5</p>
+
+    <div id="question"></div>
+
+    <input type="number" id="answer" placeholder="Your answer">
+    <button onclick="checkAnswer()">Submit</button>
+
+    <p id="result"></p>
+    <p>Score: <span id="score">0</span></p>
+  </div>
+
+  <!-- END SCREEN -->
+  <div id="endScreen" class="hidden">
+    <h2>🎉 Quiz Finished!</h2>
+    <p id="finalScore"></p>
+    <button onclick="restartQuiz()">Play Again</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

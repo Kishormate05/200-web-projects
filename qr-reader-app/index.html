@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Code Reader App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>📷 QR Code Reader</h1>
+
+    <video id="video" autoplay></video>
+
+    <canvas id="canvas" hidden></canvas>
+
+    <div class="buttons">
+        <button onclick="startScanner()">Start Camera</button>
+        <button onclick="stopScanner()">Stop Camera</button>
+    </div>
+
+    <input type="file" id="fileInput" accept="image/*">
+
+    <div id="result" class="result">
+        Scan a QR code to see result...
+    </div>
+
+</div>
+
+<!-- QR Library -->
+<script src="https://cdn.jsdelivr.net/npm/jsqr/dist/jsQR.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
